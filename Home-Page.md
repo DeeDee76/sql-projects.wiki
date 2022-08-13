@@ -1,2 +1,2 @@
-# Projects
+## Projects
 * Diamond Prices
